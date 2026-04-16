@@ -1,0 +1,446 @@
+{
+  "descriptive": {
+    "fiscal_autonomy": {
+      "mean": 50.4708,
+      "median": 52.96,
+      "std": 10.5361,
+      "min": 21.82,
+      "max": 74.44,
+      "q1": 43.825,
+      "q3": 58.135
+    },
+    "health_ratio": {
+      "mean": 1.9722,
+      "median": 1.8541,
+      "std": 0.683,
+      "min": 0.3055,
+      "max": 6.8539,
+      "q1": 1.4948,
+      "q3": 2.3626
+    },
+    "yearly": [
+      {
+        "year": 2016,
+        "fiscal_mean": 52.6384,
+        "health_mean": 1.8697,
+        "count": 243
+      },
+      {
+        "year": 2017,
+        "fiscal_mean": 53.6588,
+        "health_mean": 2.0602,
+        "count": 243
+      },
+      {
+        "year": 2018,
+        "fiscal_mean": 53.2781,
+        "health_mean": 1.895,
+        "count": 243
+      },
+      {
+        "year": 2019,
+        "fiscal_mean": 51.6084,
+        "health_mean": 1.7962,
+        "count": 243
+      },
+      {
+        "year": 2020,
+        "fiscal_mean": 44.4874,
+        "health_mean": 1.8725,
+        "count": 243
+      },
+      {
+        "year": 2021,
+        "fiscal_mean": 47.7447,
+        "health_mean": 1.9898,
+        "count": 243
+      },
+      {
+        "year": 2022,
+        "fiscal_mean": 53.3313,
+        "health_mean": 2.4076,
+        "count": 243
+      },
+      {
+        "year": 2023,
+        "fiscal_mean": 49.1213,
+        "health_mean": 1.9766,
+        "count": 243
+      },
+      {
+        "year": 2024,
+        "fiscal_mean": 48.3685,
+        "health_mean": 1.8823,
+        "count": 243
+      }
+    ],
+    "by_province": [
+      {
+        "province": "강원특별자치도",
+        "fiscal_mean": 58.534,
+        "health_mean": 1.7641,
+        "count": 171
+      },
+      {
+        "province": "경기도",
+        "fiscal_mean": 56.0882,
+        "health_mean": 1.7739,
+        "count": 288
+      },
+      {
+        "province": "경상남도",
+        "fiscal_mean": 54.2737,
+        "health_mean": 1.5669,
+        "count": 171
+      },
+      {
+        "province": "경상북도",
+        "fiscal_mean": 56.1291,
+        "health_mean": 1.8364,
+        "count": 215
+      },
+      {
+        "province": "광주광역시",
+        "fiscal_mean": 33.75,
+        "health_mean": 2.4753,
+        "count": 54
+      },
+      {
+        "province": "대구광역시",
+        "fiscal_mean": 37.7526,
+        "health_mean": 2.3684,
+        "count": 82
+      },
+      {
+        "province": "대전광역시",
+        "fiscal_mean": 35.823,
+        "health_mean": 2.4632,
+        "count": 54
+      },
+      {
+        "province": "부산광역시",
+        "fiscal_mean": 36.3142,
+        "health_mean": 2.2458,
+        "count": 153
+      },
+      {
+        "province": "서울특별시",
+        "fiscal_mean": 45.8116,
+        "health_mean": 2.4488,
+        "count": 234
+      },
+      {
+        "province": "세종특별자치시",
+        "fiscal_mean": 58.0256,
+        "health_mean": 2.3921,
+        "count": 9
+      },
+      {
+        "province": "울산광역시",
+        "fiscal_mean": 45.1333,
+        "health_mean": 2.3811,
+        "count": 54
+      },
+      {
+        "province": "인천광역시",
+        "fiscal_mean": 42.6584,
+        "health_mean": 2.3836,
+        "count": 99
+      },
+      {
+        "province": "전라남도",
+        "fiscal_mean": 52.9767,
+        "health_mean": 1.7289,
+        "count": 207
+      },
+      {
+        "province": "전북특별자치도",
+        "fiscal_mean": 53.336,
+        "health_mean": 1.6721,
+        "count": 135
+      },
+      {
+        "province": "제주특별자치도",
+        "fiscal_mean": 64.53,
+        "health_mean": 1.6146,
+        "count": 9
+      },
+      {
+        "province": "충청남도",
+        "fiscal_mean": 54.2733,
+        "health_mean": 1.9719,
+        "count": 144
+      },
+      {
+        "province": "충청북도",
+        "fiscal_mean": 55.504,
+        "health_mean": 1.7797,
+        "count": 108
+      }
+    ],
+    "by_type": [
+      {
+        "local_government_type": "광역자치단체",
+        "fiscal_mean": 50.9197,
+        "health_mean": 1.3996,
+        "count": 153
+      },
+      {
+        "local_government_type": "기초자치단체",
+        "fiscal_mean": 50.437,
+        "health_mean": 2.0153,
+        "count": 2034
+      }
+    ]
+  },
+  "correlation": {
+    "national": {
+      "pearson_r": -0.38,
+      "pearson_p": 0.0,
+      "spearman_r": -0.3895,
+      "spearman_p": 0.0,
+      "n": 2187
+    },
+    "by_province": [
+      {
+        "province": "울산광역시",
+        "pearson_r": -0.7776,
+        "pearson_p": 0.0,
+        "spearman_r": -0.5621,
+        "spearman_p": 1e-05,
+        "n": 54
+      },
+      {
+        "province": "대전광역시",
+        "pearson_r": -0.6255,
+        "pearson_p": 0.0,
+        "spearman_r": -0.1948,
+        "spearman_p": 0.158039,
+        "n": 54
+      },
+      {
+        "province": "광주광역시",
+        "pearson_r": -0.6096,
+        "pearson_p": 1e-06,
+        "spearman_r": -0.2841,
+        "spearman_p": 0.037356,
+        "n": 54
+      },
+      {
+        "province": "인천광역시",
+        "pearson_r": -0.4446,
+        "pearson_p": 4e-06,
+        "spearman_r": -0.2429,
+        "spearman_p": 0.015399,
+        "n": 99
+      },
+      {
+        "province": "경상남도",
+        "pearson_r": 0.3811,
+        "pearson_p": 0.0,
+        "spearman_r": 0.3101,
+        "spearman_p": 3.7e-05,
+        "n": 171
+      },
+      {
+        "province": "대구광역시",
+        "pearson_r": -0.363,
+        "pearson_p": 0.000803,
+        "spearman_r": -0.1447,
+        "spearman_p": 0.194688,
+        "n": 82
+      },
+      {
+        "province": "전북특별자치도",
+        "pearson_r": 0.2376,
+        "pearson_p": 0.005529,
+        "spearman_r": 0.2612,
+        "spearman_p": 0.002213,
+        "n": 135
+      },
+      {
+        "province": "서울특별시",
+        "pearson_r": -0.2219,
+        "pearson_p": 0.000629,
+        "spearman_r": 0.0597,
+        "spearman_p": 0.363633,
+        "n": 234
+      },
+      {
+        "province": "부산광역시",
+        "pearson_r": -0.2141,
+        "pearson_p": 0.007871,
+        "spearman_r": -0.0004,
+        "spearman_p": 0.996409,
+        "n": 153
+      },
+      {
+        "province": "전라남도",
+        "pearson_r": 0.1411,
+        "pearson_p": 0.042616,
+        "spearman_r": 0.1394,
+        "spearman_p": 0.045183,
+        "n": 207
+      },
+      {
+        "province": "충청북도",
+        "pearson_r": 0.1298,
+        "pearson_p": 0.180732,
+        "spearman_r": 0.1297,
+        "spearman_p": 0.180914,
+        "n": 108
+      },
+      {
+        "province": "경상북도",
+        "pearson_r": 0.1022,
+        "pearson_p": 0.135391,
+        "spearman_r": 0.022,
+        "spearman_p": 0.748612,
+        "n": 215
+      },
+      {
+        "province": "충청남도",
+        "pearson_r": -0.0477,
+        "pearson_p": 0.570483,
+        "spearman_r": -0.0237,
+        "spearman_p": 0.777845,
+        "n": 144
+      },
+      {
+        "province": "강원특별자치도",
+        "pearson_r": -0.0232,
+        "pearson_p": 0.763376,
+        "spearman_r": 0.112,
+        "spearman_p": 0.14485,
+        "n": 171
+      },
+      {
+        "province": "경기도",
+        "pearson_r": 0.0049,
+        "pearson_p": 0.934353,
+        "spearman_r": -0.1026,
+        "spearman_p": 0.082283,
+        "n": 288
+      }
+    ],
+    "by_year": [
+      {
+        "year": 2016,
+        "pearson_r": -0.4034,
+        "pearson_p": 0.0,
+        "spearman_r": -0.4265,
+        "spearman_p": 0.0,
+        "n": 243
+      },
+      {
+        "year": 2017,
+        "pearson_r": -0.4735,
+        "pearson_p": 0.0,
+        "spearman_r": -0.4722,
+        "spearman_p": 0.0,
+        "n": 243
+      },
+      {
+        "year": 2018,
+        "pearson_r": -0.4342,
+        "pearson_p": 0.0,
+        "spearman_r": -0.4173,
+        "spearman_p": 0.0,
+        "n": 243
+      },
+      {
+        "year": 2019,
+        "pearson_r": -0.4586,
+        "pearson_p": 0.0,
+        "spearman_r": -0.4087,
+        "spearman_p": 0.0,
+        "n": 243
+      },
+      {
+        "year": 2020,
+        "pearson_r": -0.2973,
+        "pearson_p": 2e-06,
+        "spearman_r": -0.3168,
+        "spearman_p": 0.0,
+        "n": 243
+      },
+      {
+        "year": 2021,
+        "pearson_r": -0.3415,
+        "pearson_p": 0.0,
+        "spearman_r": -0.34,
+        "spearman_p": 0.0,
+        "n": 243
+      },
+      {
+        "year": 2022,
+        "pearson_r": -0.6738,
+        "pearson_p": 0.0,
+        "spearman_r": -0.6562,
+        "spearman_p": 0.0,
+        "n": 243
+      },
+      {
+        "year": 2023,
+        "pearson_r": -0.3901,
+        "pearson_p": 0.0,
+        "spearman_r": -0.3903,
+        "spearman_p": 0.0,
+        "n": 243
+      },
+      {
+        "year": 2024,
+        "pearson_r": -0.3337,
+        "pearson_p": 0.0,
+        "spearman_r": -0.3469,
+        "spearman_p": 0.0,
+        "n": 243
+      }
+    ]
+  },
+  "regression": {
+    "pooled_ols": {
+      "intercept": 3.215426,
+      "coef_fiscal": -0.024632,
+      "pvalue_intercept": 0.0,
+      "pvalue_fiscal": 0.0,
+      "r_squared": 0.144372,
+      "adj_r_squared": 0.143981,
+      "n": 2187,
+      "f_statistic": 368.6802,
+      "f_pvalue": 0.0,
+      "aic": 4201.0349,
+      "bic": 4212.4154
+    },
+    "year_fe_ols": {
+      "coef_fiscal": -0.028592,
+      "pvalue_fiscal": 0.0,
+      "r_squared": 0.241294,
+      "adj_r_squared": 0.238157,
+      "n": 2187
+    },
+    "twoway_fe_ols": {
+      "coef_fiscal": -0.021543,
+      "pvalue_fiscal": 0.0,
+      "r_squared": 0.316292,
+      "adj_r_squared": 0.308383,
+      "n": 2187
+    },
+    "by_type": [
+      {
+        "type": "광역자치단체",
+        "coef_fiscal": -0.022418,
+        "pvalue_fiscal": 7e-05,
+        "r_squared": 0.099748,
+        "n": 153
+      },
+      {
+        "type": "기초자치단체",
+        "coef_fiscal": -0.024644,
+        "pvalue_fiscal": 0.0,
+        "r_squared": 0.156275,
+        "n": 2034
+      }
+    ]
+  }
+}
